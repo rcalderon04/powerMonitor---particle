@@ -1,0 +1,16 @@
+
+
+
+// Particle Control
+particle call pedox_electron_1 SYSPRT OPSTATS
+particle call pedox_electron_1 SYSTEM_CTRL 	dfu
+						safe
+						reset
+						ping
+						meta
+
+// LPR Control
+particle call pedox_electron_1 CMD 		TIMESYNC
+						RESET
+						SET_LOC_REC,1 ---- SET_LOC_REC,0
+particle call pedox_electron_1 MSGFWD HELLO
